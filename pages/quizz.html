@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../style/index.css">
+    <script src="../scripts/script.js"></script>
+</head>
+<body>
+    <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Portfolio d'<span>Emna</span></a>
+      <nav aria-label="Navigation principale">
+        <ul class="nav-menu">
+          <li><a href="../index.html" >Accueil</a></li>
+          <li><a href="parcour.html" >Parcours</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="stages.html">Stages</a></li>
+          <li><a href="matieres.html">Matières &amp; projets</a></li>
+          <li><a href="quizz.html"  class="active" aria-current="page">Quizz</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="temoignage.html">Témoignage IIT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+ 
+  <main class="container container-narrow">
+    <header class="page-title">
+        <h1>Quizz : les bases du développement web</h1>
+        <h2>10 questions sur HTML, CSS et JavaScript. Choisis une réponse par question puis clique sur « Valider ».</h2>
+    </header>
+    <section>
+        
+        
+<form id="form">
+
+    <div class="question">
+        <p class="question-titre">1. Que signifie HTML ?</p>
+        <label><input type="radio" name="q1" value="1"> HyperText Markup Language</label>
+        <label><input type="radio" name="q1" value="2"> High Tech Modern Language</label>
+        <label><input type="radio" name="q1" value="3"> Home Tool Markup Language</label>
+    </div>
+
+    <div class="question">
+        <p class="question-titre">2. Quelle balise permet de créer le plus grand titre ?</p>
+        <label><input type="radio" name="q2" value="1"> head</label>
+        <label><input type="radio" name="q2" value="2"> H6</label>
+        <label><input type="radio" name="q2" value="3"> H1</label>
+    </div>
+
+    <div class="question">
+        <p class="question-titre">3. Quelle balise permet d'insérer une image dans une page HTML ?</p>
+        <label><input type="radio" name="q3" value="1"> img</label>
+        <label><input type="radio" name="q3" value="2"> picture-src</label>
+        <label><input type="radio" name="q3" value="3"> image</label>
+    </div>
+
+    <div class="question">
+        <p class="question-titre">4. Que signifie CSS ?</p>
+        <label><input type="radio" name="q4" value="1"> Computer Style Sheets</label>
+        <label><input type="radio" name="q4" value="2"> Cascading Style Sheets</label>
+        <label><input type="radio" name="q4" value="3"> Creative Style System</label>
+    </div>
+
+    <div class="question">
+        <p class="question-titre">5. Quelle propriété CSS permet de modifier la couleur du texte ?</p>
+        <label><input type="radio" name="q5" value="1"> font-color</label>
+        <label><input type="radio" name="q5" value="2"> text-color</label>
+        <label><input type="radio" name="q5" value="3"> color</label>
+    </div>
+
+    <div class="question">
+        <p class="question-titre">6. Quel sélecteur CSS permet de cibler un élément ayant l'id « menu » ?</p>
+        <label><input type="radio" name="q6" value="1"> .menu</label>
+        <label><input type="radio" name="q6" value="2"> #menu</label>
+        <label><input type="radio" name="q6" value="3"> *.menu</label>
+    </div>
+
+    <div class="question">
+        <p class="question-titre">7. Quelle valeur de la propriété display permet de créer une mise en page flexible ?</p>
+        <label><input type="radio" name="q7" value="1"> flex</label>
+        <label><input type="radio" name="q7" value="2"> block</label>
+        <label><input type="radio" name="q7" value="3"> inline</label>
+    </div>
+
+    <div class="question">
+        <p class="question-titre">8. Quel mot-clé permet de déclarer une constante en JavaScript ?</p>
+        <label><input type="radio" name="q8" value="1"> var x = 5</label>
+        <label><input type="radio" name="q8" value="2"> const x = 5</label>
+        <label><input type="radio" name="q8" value="3"> let const x = 5</label>
+    </div>
+
+    <div class="question">
+        <p class="question-titre">9. Quelle méthode permet d'afficher un message dans la console du navigateur ?</p>
+        <label><input type="radio" name="q9" value="1"> console.log()</label>
+        <label><input type="radio" name="q9" value="2"> print()</label>
+        <label><input type="radio" name="q9" value="3"> alert.console()</label>
+    </div>
+
+    <div class="question">
+        <p class="question-titre">10. Quel événement JavaScript se déclenche lorsqu'on clique sur un bouton ?</p>
+        <label><input type="radio" name="q10" value="1"> onhover</label>
+        <label><input type="radio" name="q10" value="2"> onchange</label>
+        <label><input type="radio" name="q10" value="3"> onclick</label>
+    </div>
+
+    <input type="button" value="Valider" class="btn btn-primary" onclick="choixprop('form')">
+
+</form>
+
+    </section>
+  </main>
+ 
+  <footer class="site-footer">
+    <p>© 2026 <span class="accent">Emna</span> — Portfolio réalisé dans le cadre d'un mini-projet universitaire à l'IIT.</p>
+  </footer>
+</body>
+</html>
